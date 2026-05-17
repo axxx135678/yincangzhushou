@@ -1,0 +1,8 @@
+{
+    "name": "aaaaaa",
+    "display_name": "自己写的隐藏助手",
+    "version": "1.0.0",
+    "author": "MyScript",
+    "description": "Hide or show chat messages by floor number.",
+    "js": "index.js"
+}
